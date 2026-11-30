@@ -4,28 +4,28 @@
 class GegGastro < Formula
   desc "CLI and MCP server for school meal orders on GEG Gastro (unofficial)"
   homepage "https://github.com/udondan/geg-gastro"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/udondan/geg-gastro/releases/download/geg-gastro-v1.0.0/geg-gastro-1.0.0-aarch64-apple-darwin.tar.gz"
-      sha256 "7d0b1aaf2f65a291c1f3743435da7db654cf68c2c5b3540e2cb917983b894c0c"
+      url "https://github.com/udondan/geg-gastro/releases/download/geg-gastro-v1.1.0/geg-gastro-1.1.0-aarch64-apple-darwin.tar.gz"
+      sha256 "d37b000c09ac885a1368004edead3e3f934265371363d965cea7e700b8c0b792"
     end
     on_intel do
-      url "https://github.com/udondan/geg-gastro/releases/download/geg-gastro-v1.0.0/geg-gastro-1.0.0-x86_64-apple-darwin.tar.gz"
-      sha256 "3a7ce755e1e311bf3ee18a931d04e64e6c6e588bfa00442a3790fceb462521c1"
+      url "https://github.com/udondan/geg-gastro/releases/download/geg-gastro-v1.1.0/geg-gastro-1.1.0-x86_64-apple-darwin.tar.gz"
+      sha256 "3d59b6191ffa2a90df0608b0b1d5583581972a5cd0517b105684bbcd0979774c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/udondan/geg-gastro/releases/download/geg-gastro-v1.0.0/geg-gastro-1.0.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "96f148c909db667515241e8e53256c603642f1c13f6ca5f268e8c920706e4dc1"
+      url "https://github.com/udondan/geg-gastro/releases/download/geg-gastro-v1.1.0/geg-gastro-1.1.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "d0735eb320616e7fb484cb49d81cf96f664ff1bd24a8f89701a61c6faa2cc93c"
     end
     on_intel do
-      url "https://github.com/udondan/geg-gastro/releases/download/geg-gastro-v1.0.0/geg-gastro-1.0.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "50248f16e166592072191a3b41cfe2b1f464a53a9a7b6c724c9860cbaed543ab"
+      url "https://github.com/udondan/geg-gastro/releases/download/geg-gastro-v1.1.0/geg-gastro-1.1.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "54f1e20ba30d44c1442bf3e76cd82402539ec1ff254959e1e84cabadbd046cc4"
     end
   end
 
