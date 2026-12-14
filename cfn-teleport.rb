@@ -4,33 +4,33 @@
 class CfnTeleport < Formula
   desc "A command line-tool which can move CloudFormation resources between stacks"
   homepage "https://github.com/udondan/cfn-teleport"
-  version "0.52.10"
+  version "0.52.12"
   license "Apache-2.0"
 
   if OS.mac?
     if Hardware::CPU.intel?
-      url "https://github.com/udondan/cfn-teleport/releases/download/v0.52.10/cfn-teleport-x86_64-apple-darwin-v0.52.10.dmg"
-      sha256 "9705bafd6ff7e733b7282c7ca5516dc8f0a81386774b79b701e2240e87a66655"
+      url "https://github.com/udondan/cfn-teleport/releases/download/v0.52.12/cfn-teleport-x86_64-apple-darwin-v0.52.12.dmg"
+      sha256 "36e7f8174adfc2b3ae9b6d278a81b6a5d521cfd67c89213d8cbe46cdaa8559df"
     elsif Hardware::CPU.arm?
-      url "https://github.com/udondan/cfn-teleport/releases/download/v0.52.10/cfn-teleport-aarch64-apple-darwin-v0.52.10.dmg"
-      sha256 "73281083f3b73b97f059260d648453e958c4567cba16f2452e576e9b775883c4"
+      url "https://github.com/udondan/cfn-teleport/releases/download/v0.52.12/cfn-teleport-aarch64-apple-darwin-v0.52.12.dmg"
+      sha256 "79243e7587fe4ea1d6eea19471ae0d1b55100d13c8f8a91a50dbcc6960572595"
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/udondan/cfn-teleport/releases/download/v0.52.10/cfn-teleport-aarch64-unknown-linux-musl-v0.52.10.tar.gz"
-        sha256 "956162ab638ffb0ce784bcb8b2cfbef68e8fe30f7178417fa83eb122f625b060"
+        url "https://github.com/udondan/cfn-teleport/releases/download/v0.52.12/cfn-teleport-aarch64-unknown-linux-musl-v0.52.12.tar.gz"
+        sha256 "1a9cd90c480a77c0880b5805620b5022c2890341860da430d8c85dd87bc0152e"
       elsif Hardware::CPU.is_32_bit?
-        url "https://github.com/udondan/cfn-teleport/releases/download/v0.52.10/cfn-teleport-arm-unknown-linux-musleabihf-v0.52.10.tar.gz"
-        sha256 "fcf22b370553f7c81df072a8ce616043c99b5503515ebf79b2bca915fb75bca1"
+        url "https://github.com/udondan/cfn-teleport/releases/download/v0.52.12/cfn-teleport-arm-unknown-linux-musleabihf-v0.52.12.tar.gz"
+        sha256 "d58e62cf55415b2cd32a34e626a5739de6b36bb90fb82c408704ed203296a331"
       end
     elsif Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/udondan/cfn-teleport/releases/download/v0.52.10/cfn-teleport-x86_64-unknown-linux-musl-v0.52.10.tar.gz"
-        sha256 "f6822ae968ebf14ff8be8ab7eae7223b09a00b99dbe775c8fc9b52a43ce775a4"
+        url "https://github.com/udondan/cfn-teleport/releases/download/v0.52.12/cfn-teleport-x86_64-unknown-linux-musl-v0.52.12.tar.gz"
+        sha256 "c41af778efe3310d273aa211f6761e24519476e09f57a34631d8e812ff185146"
       elsif Hardware::CPU.is_32_bit?
-        url "https://github.com/udondan/cfn-teleport/releases/download/v0.52.10/cfn-teleport-i686-unknown-linux-musl-v0.52.10.tar.gz"
-        sha256 "f6bf1ae516d08d5eb737f4bfeebe72c7f03623a66bdc3ed6e17fdbdcff59eb1c"
+        url "https://github.com/udondan/cfn-teleport/releases/download/v0.52.12/cfn-teleport-i686-unknown-linux-musl-v0.52.12.tar.gz"
+        sha256 "a6f1805e546901237920871938f882e78e2884fb621fd6bc71405d7ca166a150"
       end
     end
   end
