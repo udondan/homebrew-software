@@ -4,28 +4,28 @@
 class ReviewLoop < Formula
   desc "Work through the findings of AI review bots on pull requests"
   homepage "https://github.com/udondan/review-loop"
-  version "0.1.1"
+  version "0.1.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/udondan/review-loop/releases/download/v0.1.1/rlp-0.1.1-aarch64-apple-darwin.tar.gz"
-      sha256 "490a24562faffec2433b0930fd42fcef5c615790f22f5e263305f9168f05aee9"
+      url "https://github.com/udondan/review-loop/releases/download/v0.1.2/rlp-0.1.2-aarch64-apple-darwin.tar.gz"
+      sha256 "611febc3a484db35334c2459eda61c93e8d4b4a8043974c008268ef1e10cf680"
     end
     on_intel do
-      url "https://github.com/udondan/review-loop/releases/download/v0.1.1/rlp-0.1.1-x86_64-apple-darwin.tar.gz"
-      sha256 "8790e11a7b94a7bda02cefb34591f14ec2eac0239077b54b2d3dcde5780bf109"
+      url "https://github.com/udondan/review-loop/releases/download/v0.1.2/rlp-0.1.2-x86_64-apple-darwin.tar.gz"
+      sha256 "11563f63b4fb2e38e530c837c91f2c63e45c275ef015e05d5e1c4a56bcf03f61"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/udondan/review-loop/releases/download/v0.1.1/rlp-0.1.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "1bc0dd94f9b99f86b745b6ae782a84adca7d43effd29601d08af80175cd3cd88"
+      url "https://github.com/udondan/review-loop/releases/download/v0.1.2/rlp-0.1.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "28bdfe6817b1a50353c9e802ddad16f88fbf14f64a727a72e910b02ccb7f4948"
     end
     on_intel do
-      url "https://github.com/udondan/review-loop/releases/download/v0.1.1/rlp-0.1.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "61159ba2d811965a099f326e9caac86f1f6fa1f7ece297633a216657aabeb183"
+      url "https://github.com/udondan/review-loop/releases/download/v0.1.2/rlp-0.1.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "f43afaff6a152ca38cdd82e1c11d1e6d796267c2070098baade2e46f565dc716"
     end
   end
 
