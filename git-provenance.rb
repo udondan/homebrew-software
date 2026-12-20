@@ -4,36 +4,41 @@
 class GitProvenance < Formula
   desc "Hidden, encrypted provenance stamps for git commits"
   homepage "https://github.com/udondan/git-provenance"
-  version "0.2.2"
+  version "0.2.3"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/udondan/git-provenance/releases/download/v0.2.2/git-provenance-0.2.2-aarch64-apple-darwin.tar.gz"
-      sha256 "c91fe72c2034f5064a19c00ab6520edd58ec1f8118e578602d9be38addab820d"
+      url "https://github.com/udondan/git-provenance/releases/download/v0.2.3/git-provenance-0.2.3-aarch64-apple-darwin.tar.gz"
+      sha256 "5bb6a9dc97a93dc393c82390dc5b96625f7e279b0be66e2eee6f79919de9e583"
     end
     on_intel do
-      url "https://github.com/udondan/git-provenance/releases/download/v0.2.2/git-provenance-0.2.2-x86_64-apple-darwin.tar.gz"
-      sha256 "089a09ce0b7a0b6d804d45eba9a2ce79ef94cf9d1a0a5931ba10c784ae93d0f5"
+      url "https://github.com/udondan/git-provenance/releases/download/v0.2.3/git-provenance-0.2.3-x86_64-apple-darwin.tar.gz"
+      sha256 "be983ef55e8767a55b094dff191488a0d4996982076d99b733b386fcf88e7371"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/udondan/git-provenance/releases/download/v0.2.2/git-provenance-0.2.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "925f18c2fcc25faf4635f9d0dbb9e82ba56f0fcdf33220fa8949635c71a45f6c"
+      url "https://github.com/udondan/git-provenance/releases/download/v0.2.3/git-provenance-0.2.3-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "334d10131e1b3c5d3c6cdaf19a899796635dc86a167f5bb9c77862a983c5d4b3"
     end
     on_intel do
-      url "https://github.com/udondan/git-provenance/releases/download/v0.2.2/git-provenance-0.2.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "208f0fa50770476c187706dca50b5a85cc3c923ccc15948e7b42c376a3a3492b"
+      url "https://github.com/udondan/git-provenance/releases/download/v0.2.3/git-provenance-0.2.3-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "39ff7351a6cbd639f18115a309bc0d2e789a9cf79ab12f5c743947418ef9ca4b"
     end
   end
 
   def install
     bin.install "git-provenance"
+    bash_completion.install "completions/git-provenance.bash" => "git-provenance"
+    zsh_completion.install "completions/_git-provenance"
+    # The completion of git for zsh looks for this name.
+    zsh_completion.install_symlink "_git-provenance" => "_git_provenance"
+    fish_completion.install "completions/git-provenance.fish"
   end
 
   test do
-    assert_match "git-provenance <command>", shell_output("#{bin}/git-provenance 2>&1", 2)
+    assert_match version.to_s, shell_output("#{bin}/git-provenance --version")
   end
 end
