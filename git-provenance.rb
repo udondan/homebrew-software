@@ -4,28 +4,28 @@
 class GitProvenance < Formula
   desc "Hidden, encrypted provenance stamps for git commits"
   homepage "https://github.com/udondan/git-provenance"
-  version "0.3.3"
+  version "1.0.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/udondan/git-provenance/releases/download/v0.3.3/git-provenance-0.3.3-aarch64-apple-darwin.tar.gz"
-      sha256 "d2c952866fcebc0e9e570c9a64f32ef4e7c9ca4bf95c97a36fb5ea647226fd1f"
+      url "https://github.com/udondan/git-provenance/releases/download/v1.0.0/git-provenance-1.0.0-aarch64-apple-darwin.tar.gz"
+      sha256 "3eb5a85be721ab1f3cf2cd60bbfcf39f15731082c906efea37ccfa2df5696de0"
     end
     on_intel do
-      url "https://github.com/udondan/git-provenance/releases/download/v0.3.3/git-provenance-0.3.3-x86_64-apple-darwin.tar.gz"
-      sha256 "f2a53c69f64cf106851c1b8d84640edc94dca30399bb928842d99cac436796b0"
+      url "https://github.com/udondan/git-provenance/releases/download/v1.0.0/git-provenance-1.0.0-x86_64-apple-darwin.tar.gz"
+      sha256 "3a315bd424d8f2053a55ffc2ceebd3ab2d23d8d54540ed0ec49d4b512235e7fe"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/udondan/git-provenance/releases/download/v0.3.3/git-provenance-0.3.3-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "5188a7c650db97bb674f1b3889d3a97c05532b8ee76bc74e1a16838fc615fb1e"
+      url "https://github.com/udondan/git-provenance/releases/download/v1.0.0/git-provenance-1.0.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "a449f5cb2f19f8b0b54dcf3755ee7a68806d44d3ddc094c4305c255ab18ae411"
     end
     on_intel do
-      url "https://github.com/udondan/git-provenance/releases/download/v0.3.3/git-provenance-0.3.3-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8176474a16b3f87e95a007feedb9ae6c647aad62ee3eb254c4c7d2d1e92e053d"
+      url "https://github.com/udondan/git-provenance/releases/download/v1.0.0/git-provenance-1.0.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ebdd0097fb365a5688e53e11fb75363e720c438a5e2750719af7bd34de657a8a"
     end
   end
 
