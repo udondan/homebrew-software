@@ -4,28 +4,28 @@
 class GitProvenance < Formula
   desc "Hidden, encrypted provenance stamps for git commits"
   homepage "https://github.com/udondan/git-provenance"
-  version "0.3.0"
+  version "0.3.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/udondan/git-provenance/releases/download/v0.3.0/git-provenance-0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "1c45c13d8e1d67c8c1e6fa4cb7f281f366ef7616ca36c5cb0c873b1f24dae640"
+      url "https://github.com/udondan/git-provenance/releases/download/v0.3.1/git-provenance-0.3.1-aarch64-apple-darwin.tar.gz"
+      sha256 "a3c421f55025e1293f616ed7523c73d566cc404a21cef9cd09371ec6f2e3516f"
     end
     on_intel do
-      url "https://github.com/udondan/git-provenance/releases/download/v0.3.0/git-provenance-0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "204335da69abfebf5acd7b6d936c07facdc43b3d3ef493b14786f3589ecdd1f7"
+      url "https://github.com/udondan/git-provenance/releases/download/v0.3.1/git-provenance-0.3.1-x86_64-apple-darwin.tar.gz"
+      sha256 "31fe57fe431646a8a9054d03cfc1e99640f86ea193b8f3131b2f2e20f99c6f94"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/udondan/git-provenance/releases/download/v0.3.0/git-provenance-0.3.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "e0e9002c9254c8590541996a38c11a40eccb71bba8dad238e7c313b25838ac9d"
+      url "https://github.com/udondan/git-provenance/releases/download/v0.3.1/git-provenance-0.3.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "7dcc5961a0cfb01820dca2a8a0d40ec3846279e4d57af9c85f5e67353dd82ea7"
     end
     on_intel do
-      url "https://github.com/udondan/git-provenance/releases/download/v0.3.0/git-provenance-0.3.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e88414edbc612c2a0da7a88c177d1728406cf00872d6861d85153b705f77a17f"
+      url "https://github.com/udondan/git-provenance/releases/download/v0.3.1/git-provenance-0.3.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "5eccdf2976fcab04d04aee029e11ec81f960857a2e63a76a7fca9703dccd77f4"
     end
   end
 
