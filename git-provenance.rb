@@ -4,28 +4,28 @@
 class GitProvenance < Formula
   desc "Hidden, encrypted provenance stamps for git commits"
   homepage "https://github.com/udondan/git-provenance"
-  version "0.2.3"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/udondan/git-provenance/releases/download/v0.2.3/git-provenance-0.2.3-aarch64-apple-darwin.tar.gz"
-      sha256 "5bb6a9dc97a93dc393c82390dc5b96625f7e279b0be66e2eee6f79919de9e583"
+      url "https://github.com/udondan/git-provenance/releases/download/v0.3.0/git-provenance-0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "1c45c13d8e1d67c8c1e6fa4cb7f281f366ef7616ca36c5cb0c873b1f24dae640"
     end
     on_intel do
-      url "https://github.com/udondan/git-provenance/releases/download/v0.2.3/git-provenance-0.2.3-x86_64-apple-darwin.tar.gz"
-      sha256 "be983ef55e8767a55b094dff191488a0d4996982076d99b733b386fcf88e7371"
+      url "https://github.com/udondan/git-provenance/releases/download/v0.3.0/git-provenance-0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "204335da69abfebf5acd7b6d936c07facdc43b3d3ef493b14786f3589ecdd1f7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/udondan/git-provenance/releases/download/v0.2.3/git-provenance-0.2.3-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "334d10131e1b3c5d3c6cdaf19a899796635dc86a167f5bb9c77862a983c5d4b3"
+      url "https://github.com/udondan/git-provenance/releases/download/v0.3.0/git-provenance-0.3.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "e0e9002c9254c8590541996a38c11a40eccb71bba8dad238e7c313b25838ac9d"
     end
     on_intel do
-      url "https://github.com/udondan/git-provenance/releases/download/v0.2.3/git-provenance-0.2.3-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "39ff7351a6cbd639f18115a309bc0d2e789a9cf79ab12f5c743947418ef9ca4b"
+      url "https://github.com/udondan/git-provenance/releases/download/v0.3.0/git-provenance-0.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "e88414edbc612c2a0da7a88c177d1728406cf00872d6861d85153b705f77a17f"
     end
   end
 
