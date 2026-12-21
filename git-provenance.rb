@@ -4,28 +4,28 @@
 class GitProvenance < Formula
   desc "Hidden, encrypted provenance stamps for git commits"
   homepage "https://github.com/udondan/git-provenance"
-  version "0.3.1"
+  version "0.3.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/udondan/git-provenance/releases/download/v0.3.1/git-provenance-0.3.1-aarch64-apple-darwin.tar.gz"
-      sha256 "a3c421f55025e1293f616ed7523c73d566cc404a21cef9cd09371ec6f2e3516f"
+      url "https://github.com/udondan/git-provenance/releases/download/v0.3.2/git-provenance-0.3.2-aarch64-apple-darwin.tar.gz"
+      sha256 "894db13898872759b7ede18005ff4d20e15da8bf7544c0bc210aa23a906af2b8"
     end
     on_intel do
-      url "https://github.com/udondan/git-provenance/releases/download/v0.3.1/git-provenance-0.3.1-x86_64-apple-darwin.tar.gz"
-      sha256 "31fe57fe431646a8a9054d03cfc1e99640f86ea193b8f3131b2f2e20f99c6f94"
+      url "https://github.com/udondan/git-provenance/releases/download/v0.3.2/git-provenance-0.3.2-x86_64-apple-darwin.tar.gz"
+      sha256 "74d7d29d8cffca2861830f5f077c06bf0fc2a6c9fe12bb5bda6ee5f9b24bd8b2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/udondan/git-provenance/releases/download/v0.3.1/git-provenance-0.3.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "7dcc5961a0cfb01820dca2a8a0d40ec3846279e4d57af9c85f5e67353dd82ea7"
+      url "https://github.com/udondan/git-provenance/releases/download/v0.3.2/git-provenance-0.3.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "43acea8ee22f87841240db46437652e94dea74919e3ae9b0b0787ee1769b3c58"
     end
     on_intel do
-      url "https://github.com/udondan/git-provenance/releases/download/v0.3.1/git-provenance-0.3.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "5eccdf2976fcab04d04aee029e11ec81f960857a2e63a76a7fca9703dccd77f4"
+      url "https://github.com/udondan/git-provenance/releases/download/v0.3.2/git-provenance-0.3.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "01d5b24b624ee3d0f62767c27c076616d1e6dab6dc115e1d22328441e15c08e9"
     end
   end
 
