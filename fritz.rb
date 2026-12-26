@@ -4,28 +4,28 @@
 class Fritz < Formula
   desc "CLI and MCP server for FRITZ!Box routers (unofficial)"
   homepage "https://github.com/udondan/fritz"
-  version "0.2.8"
+  version "0.2.9"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/udondan/fritz/releases/download/fritz-v0.2.8/fritz-0.2.8-aarch64-apple-darwin.tar.gz"
-      sha256 "929fa458e8391d78d4e8118191208ee3e60df5bb2a9ad43d3a5d0369809edcc5"
+      url "https://github.com/udondan/fritz/releases/download/fritz-v0.2.9/fritz-0.2.9-aarch64-apple-darwin.tar.gz"
+      sha256 "e4698f82ab8d989a3ea3ae730cb767d8b8e0885647704eeb9dee6a87a24949cc"
     end
     on_intel do
-      url "https://github.com/udondan/fritz/releases/download/fritz-v0.2.8/fritz-0.2.8-x86_64-apple-darwin.tar.gz"
-      sha256 "217176be968dcb279b1daeb2eb3610c3641874a9d8f8d32f7c9dd0dba87154ea"
+      url "https://github.com/udondan/fritz/releases/download/fritz-v0.2.9/fritz-0.2.9-x86_64-apple-darwin.tar.gz"
+      sha256 "39dd504963cf8a78fec081531305dc6eed48c7652e487dbc3b5c46ba5bb2d489"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/udondan/fritz/releases/download/fritz-v0.2.8/fritz-0.2.8-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "2e86f6726e42bf5a33b4231b5cced57638e8f34ba27927061c68ef2980cdbfa8"
+      url "https://github.com/udondan/fritz/releases/download/fritz-v0.2.9/fritz-0.2.9-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "2bdea1346a6481de789f9e52a63c2879a280e3f203c010ba9d09415557cae43c"
     end
     on_intel do
-      url "https://github.com/udondan/fritz/releases/download/fritz-v0.2.8/fritz-0.2.8-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "1c55c26c666487783327a92163f696a4fc621c21a6ef9918500883825b9bf086"
+      url "https://github.com/udondan/fritz/releases/download/fritz-v0.2.9/fritz-0.2.9-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "cbc527b2eaa4076d7d3b5f2408aff32fd17e21eef47641455b60396729516636"
     end
   end
 
