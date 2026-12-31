@@ -4,28 +4,28 @@
 class Doctolib < Formula
   desc "CLI and MCP server for Doctolib (unofficial)"
   homepage "https://github.com/udondan/doctolib"
-  version "0.1.1"
+  version "1.0.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/udondan/doctolib/releases/download/doctolib-v0.1.1/doctolib-0.1.1-aarch64-apple-darwin.tar.gz"
-      sha256 "397448403d1566b88d164f82d12a4a7b4d3fda7a4e6b7acc003bf75ce5773d75"
+      url "https://github.com/udondan/doctolib/releases/download/doctolib-v1.0.0/doctolib-1.0.0-aarch64-apple-darwin.tar.gz"
+      sha256 "830cd3169a0ba9b1dc835e74aec46fb74c7509fe5eaa20ee02b5fe42bfe980c8"
     end
     on_intel do
-      url "https://github.com/udondan/doctolib/releases/download/doctolib-v0.1.1/doctolib-0.1.1-x86_64-apple-darwin.tar.gz"
-      sha256 "338445b33c36c0f9858d38f1d6a0c2f98b095db5b6f9ed2c428e660ca6aaf629"
+      url "https://github.com/udondan/doctolib/releases/download/doctolib-v1.0.0/doctolib-1.0.0-x86_64-apple-darwin.tar.gz"
+      sha256 "f89d627ae15fbd9b4d10d6f809b397ec409d4d9ee61735820191312567e0e4bb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/udondan/doctolib/releases/download/doctolib-v0.1.1/doctolib-0.1.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "56ca3bedac2205289ec003ea4ff7b6bfa0388045cad3536acf0b3eff778ba6c5"
+      url "https://github.com/udondan/doctolib/releases/download/doctolib-v1.0.0/doctolib-1.0.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "a2696fc96d27496621ab3151c5e7a796fd2889dbfcb4a84ac5c52587724ccb58"
     end
     on_intel do
-      url "https://github.com/udondan/doctolib/releases/download/doctolib-v0.1.1/doctolib-0.1.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "c1dedf5d9a6de2951dbc2b0beb1f57b75b84d59610e4656f4b149bf6ff3170b2"
+      url "https://github.com/udondan/doctolib/releases/download/doctolib-v1.0.0/doctolib-1.0.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "360218cf603cd50ac17fcdae3eac675bbd4c62f332bdf48b1746f47e9b345bf7"
     end
   end
 
